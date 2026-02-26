@@ -4,7 +4,6 @@
 ![Vite](https://img.shields.io/badge/Vite-5-646CFF?style=for-the-badge&logo=vite)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3-38BDF8?style=for-the-badge&logo=tailwindcss)
 ![React Router](https://img.shields.io/badge/React_Router-6-CA4245?style=for-the-badge&logo=reactrouter)
-![License](https://img.shields.io/badge/Licença-MIT-green?style=for-the-badge)
 
 > Sistema web de agendamento desenvolvido como projeto de extensão universitária para a clínica de beleza **Eliane Barbieri Beauty Clinic**. Permite que clientes agendem serviços online e que administradores gerenciem toda a operação do salão por meio de um painel dedicado.
 
