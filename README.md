@@ -194,7 +194,10 @@ Como o projeto ainda utiliza **mock de dados**, use as credenciais abaixo para t
 
 | Landing Page | Agendamento | Dashboard Admin |
 |---|---|---|
-| ![home](#) | ![schedule](#) | ![dashboard](#) |
+| ![home](<img width="1281" height="947" alt="image" src="https://github.com/user-attachments/assets/bb69b48f-1117-4a25-b9ca-171427266e6b" />
+) | ![schedule](<img width="1183" height="816" alt="image" src="https://github.com/user-attachments/assets/3076cc23-0e89-4ab1-a17f-4e6612cdf74e" />
+) | ![dashboard](<img width="1892" height="853" alt="image" src="https://github.com/user-attachments/assets/5da87c55-0e0f-4c97-828a-366f14423051" />
+) |
 
 ---
 
