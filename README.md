@@ -1,16 +1,227 @@
-# React + Vite
+# 💅 Eliane Barbieri Beauty Clinic — Sistema de Agendamento
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react)
+![Vite](https://img.shields.io/badge/Vite-5-646CFF?style=for-the-badge&logo=vite)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3-38BDF8?style=for-the-badge&logo=tailwindcss)
+![React Router](https://img.shields.io/badge/React_Router-6-CA4245?style=for-the-badge&logo=reactrouter)
+![License](https://img.shields.io/badge/Licença-MIT-green?style=for-the-badge)
 
-Currently, two official plugins are available:
+> Sistema web de agendamento desenvolvido como projeto de extensão universitária para a clínica de beleza **Eliane Barbieri Beauty Clinic**. Permite que clientes agendem serviços online e que administradores gerenciem toda a operação do salão por meio de um painel dedicado.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 📋 Índice
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- [Sobre o Projeto](#-sobre-o-projeto)
+- [Funcionalidades](#-funcionalidades)
+- [Tecnologias](#-tecnologias)
+- [Estrutura de Pastas](#-estrutura-de-pastas)
+- [Como Rodar](#-como-rodar)
+- [Usuários de Demo](#-usuários-de-demo)
+- [Rotas da Aplicação](#-rotas-da-aplicação)
+- [Screenshots](#-screenshots)
+- [Próximos Passos](#-próximos-passos)
+- [Autores](#-autores)
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📖 Sobre o Projeto
+
+Antes deste sistema, todos os agendamentos da clínica eram feitos via WhatsApp ou "boca a boca", anotados em agenda de papel. Isso causava:
+
+- ❌ Agendamentos duplicados no mesmo horário
+- ❌ Dificuldade para encontrar horários vagos
+- ❌ Perda de tempo dos profissionais
+- ❌ Alta taxa de não comparecimento por falta de lembretes
+
+Este sistema resolve todos esses problemas centralizando e automatizando a gestão da agenda.
+
+---
+
+## ✨ Funcionalidades
+
+### 👩 Área do Cliente
+- [x] Landing page com apresentação dos serviços
+- [x] Fluxo de agendamento em 4 etapas (serviço → profissional → data/hora → confirmação)
+- [x] Login e cadastro
+- [x] Visualização de agendamentos
+
+### 🛠️ Painel Administrativo
+- [x] Dashboard com estatísticas (agendamentos, clientes, faturamento, profissionais)
+- [x] Gestão completa da agenda (confirmar, cancelar, reagendar)
+- [x] Cadastro e gestão de clientes
+- [x] Cadastro e gestão de serviços (nome, preço, duração)
+- [x] Cadastro e gestão de profissionais
+- [x] Interface totalmente responsiva (mobile + desktop)
+
+### 🔔 UX & Notificações
+- [x] Toasts de feedback em todas as ações (Sonner)
+- [x] Ícones contextuais em toda a interface (React Icons)
+- [x] Sidebar com drawer responsivo no mobile
+- [x] Proteção de rotas por perfil (cliente / admin)
+
+---
+
+## 🚀 Tecnologias
+
+| Tecnologia | Versão | Uso |
+|---|---|---|
+| [React](https://react.dev/) | 18 | Framework principal |
+| [Vite](https://vitejs.dev/) | 5 | Bundler e dev server |
+| [Tailwind CSS](https://tailwindcss.com/) | 3 | Estilização |
+| [React Router DOM](https://reactrouter.com/) | 6 | Navegação e rotas |
+| [React Icons](https://react-icons.github.io/react-icons/) | 5 | Ícones |
+| [Sonner](https://sonner.emilkowal.ski/) | 1 | Toasts de notificação |
+
+---
+
+## 📁 Estrutura de Pastas
+
+```
+beauty-clinic/
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── Header.jsx          # Header responsivo (cliente e admin)
+│   │   └── Sidebar.jsx         # Sidebar do painel admin
+│   │
+│   ├── context/
+│   │   └── AuthContext.jsx     # Contexto global de autenticação
+│   │
+│   ├── layouts/
+│   │   ├── ClientLayout.jsx    # Layout para páginas do cliente
+│   │   └── MainLayout.jsx      # Layout para o painel admin (com drawer mobile)
+│   │
+│   ├── mocks/
+│   │   ├── appointments.js     # Mock de agendamentos
+│   │   ├── clients.js          # Mock de clientes
+│   │   ├── professionals.js    # Mock de profissionais
+│   │   └── services.js         # Mock de serviços
+│   │
+│   ├── pages/
+│   │   ├── Home.jsx            # Landing page da clínica
+│   │   ├── Login.jsx           # Tela de login
+│   │   ├── Schedule.jsx        # Fluxo de agendamento (4 etapas)
+│   │   └── admin/
+│   │       ├── Dashboard.jsx           # Painel com métricas gerais
+│   │       ├── AdminSchedule.jsx       # Gestão da agenda
+│   │       ├── AdminClients.jsx        # Gestão de clientes
+│   │       ├── AdminServices.jsx       # Gestão de serviços
+│   │       └── AdminProfessionals.jsx  # Gestão de profissionais
+│   │
+│   ├── routes/
+│   │   └── AppRoutes.jsx       # Definição de todas as rotas
+│   │
+│   ├── App.jsx
+│   └── main.jsx
+│
+├── index.html
+├── tailwind.config.js
+├── vite.config.js
+└── package.json
+```
+
+---
+
+## ⚙️ Como Rodar
+
+### Pré-requisitos
+
+- [Node.js](https://nodejs.org/) v18 ou superior
+- [npm](https://www.npmjs.com/) v9 ou superior
+
+### Instalação
+
+```bash
+# 1. Clone o repositório
+git clone https://github.com/seu-usuario/beauty-clinic.git
+
+# 2. Acesse a pasta do projeto
+cd beauty-clinic
+
+# 3. Instale as dependências
+npm install
+
+# 4. Inicie o servidor de desenvolvimento
+npm run dev
+```
+
+A aplicação estará disponível em `http://localhost:5173`
+
+### Build para Produção
+
+```bash
+npm run build
+```
+
+---
+
+## 👤 Usuários de Demo
+
+Como o projeto ainda utiliza **mock de dados**, use as credenciais abaixo para testar:
+
+| Perfil | E-mail | Senha | Acesso |
+|---|---|---|---|
+| **Admin** | `eliane@clinic.com` | `123456` | Painel completo `/admin` |
+| **Cliente** | `maria@email.com` | `123456` | Área do cliente `/` |
+
+---
+
+## 🗺️ Rotas da Aplicação
+
+### Área Pública / Cliente
+
+| Rota | Página | Descrição |
+|---|---|---|
+| `/` | Home | Landing page da clínica |
+| `/login` | Login | Autenticação |
+| `/schedule` | Schedule | Fluxo de agendamento em 4 etapas |
+
+### Painel Administrativo (protegido)
+
+| Rota | Página | Descrição |
+|---|---|---|
+| `/admin` | Dashboard | Visão geral e métricas |
+| `/admin/schedule` | AdminSchedule | Gerenciar todos os agendamentos |
+| `/admin/clients` | AdminClients | Gerenciar clientes |
+| `/admin/services` | AdminServices | Gerenciar serviços |
+| `/admin/professionals` | AdminProfessionals | Gerenciar profissionais |
+
+---
+
+## 📸 Screenshots
+
+> *(Adicione aqui os screenshots das telas principais após rodar o projeto)*
+
+| Landing Page | Agendamento | Dashboard Admin |
+|---|---|---|
+| ![home](#) | ![schedule](#) | ![dashboard](#) |
+
+---
+
+## 🔮 Próximos Passos
+
+- [ ] Integração com banco de dados real (Supabase / Firebase)
+- [ ] Autenticação real com JWT
+- [ ] Envio de lembretes por e-mail / WhatsApp
+- [ ] Relatórios de faturamento para o(a) dono(a) do salão
+- [ ] Aplicativo mobile (React Native)
+- [ ] Integração com sistema de pagamento
+
+---
+
+## 🎓 Contexto Acadêmico
+
+Este projeto foi desenvolvido como **Projeto de Extensão Universitária**, com o objetivo de aplicar conhecimentos de desenvolvimento web na solução de um problema real de uma empresa local, contribuindo para a comunidade e para o aprendizado prático dos desenvolvedores.
+
+---
+
+## 👨‍💻 Autores
+
+Desenvolvido com 💜 por estudantes de **Análise e Desenvolvimento de Sistemas**.
+
+---
+
+## 📄 Licença
+
+Este projeto está sob a licença **MIT**. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
