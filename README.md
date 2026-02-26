@@ -201,11 +201,10 @@ Como o projeto ainda utiliza **mock de dados**, use as credenciais abaixo para t
 
 ## 🔮 Próximos Passos
 
-- [ ] Integração com banco de dados real (Supabase / Firebase)
+- [ ] Integração com banco de dados real 
 - [ ] Autenticação real com JWT
 - [ ] Envio de lembretes por e-mail / WhatsApp
 - [ ] Relatórios de faturamento para o(a) dono(a) do salão
-- [ ] Aplicativo mobile (React Native)
 - [ ] Integração com sistema de pagamento
 
 ---
@@ -215,13 +214,3 @@ Como o projeto ainda utiliza **mock de dados**, use as credenciais abaixo para t
 Este projeto foi desenvolvido como **Projeto de Extensão Universitária**, com o objetivo de aplicar conhecimentos de desenvolvimento web na solução de um problema real de uma empresa local, contribuindo para a comunidade e para o aprendizado prático dos desenvolvedores.
 
 ---
-
-## 👨‍💻 Autores
-
-Desenvolvido com 💜 por estudantes de **Análise e Desenvolvimento de Sistemas**.
-
----
-
-## 📄 Licença
-
-Este projeto está sob a licença **MIT**. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
