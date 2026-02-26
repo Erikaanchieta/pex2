@@ -192,6 +192,11 @@ Como o projeto ainda utiliza **mock de dados**, use as credenciais abaixo para t
 <img width="1281" height="947" alt="image" src="https://github.com/user-attachments/assets/bb69b48f-1117-4a25-b9ca-171427266e6b" />
 <img width="1183" height="816" alt="image" src="https://github.com/user-attachments/assets/3076cc23-0e89-4ab1-a17f-4e6612cdf74e" />
 <img width="1892" height="853" alt="image" src="https://github.com/user-attachments/assets/5da87c55-0e0f-4c97-828a-366f14423051" />
+<img width="1884" height="718" alt="image" src="https://github.com/user-attachments/assets/6f78229b-0001-4014-9209-7e22332269cf" />
+<img width="1909" height="490" alt="image" src="https://github.com/user-attachments/assets/d6df9d8a-63ae-4737-a9c6-b4b43297600a" />
+<img width="1876" height="798" alt="image" src="https://github.com/user-attachments/assets/a3a9304b-208e-48dc-817e-9cf4255d00e4" />
+<img width="1902" height="668" alt="image" src="https://github.com/user-attachments/assets/adbe8d5f-1daf-4bea-9218-aaf8b15695f7" />
+
 
 ---
 
